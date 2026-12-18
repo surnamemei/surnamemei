@@ -8,11 +8,13 @@ Electrical engineering student at the University of Sydney. I work on signal pro
 
 ## [Reliability at the Limits](https://surnamemei.github.io/groundinglab/series/)
 
-Two interactive experiments on when to trust a result. [Watch the ten-second replays](https://surnamemei.github.io/groundinglab/series/) or try a case below.
+[Watch three ten-second replays](https://surnamemei.github.io/groundinglab/series/) or try a case below.
 
-| [Signal Detective](https://surnamemei.github.io/signal-detective/?lang=en#ch1) | [GroundingLab](https://surnamemei.github.io/groundinglab/?lang=en#reg1/qwen/all/1/0) |
+| Lab | Try it |
 | :--- | :--- |
-| **When should you trust a signal?** Three frequencies stay fixed while a two-tone fit jumps between branches. [Change the error budget](https://surnamemei.github.io/signal-detective/?lang=en#ch2). | **When should you trust an AI answer?** Inspect 25 regressions, then [swap two records](https://surnamemei.github.io/groundinglab/?lang=en#b1/B4/alt/1) and see which value the model borrows. |
+| [Signal Detective](https://surnamemei.github.io/signal-detective/?lang=en#ch1) | **When should you trust a signal?** Three frequencies stay fixed while a two-tone fit jumps between branches. [Change the error budget](https://surnamemei.github.io/signal-detective/?lang=en#ch2). |
+| [GroundingLab](https://surnamemei.github.io/groundinglab/?lang=en#reg1/qwen/all/1/0) | **When should you trust an AI answer?** Inspect 25 regressions, then [swap two records](https://surnamemei.github.io/groundinglab/?lang=en#b1/B4/alt/1) and see which value the model borrows. |
+| [WebDAQ](https://surnamemei.github.io/webdaq/?lang=en#serial) | **Can a clean waveform hide lost frames?** Start the simulated stream and diagnose a snapshot, or [inspect a BIN capture](https://surnamemei.github.io/webdaq/?lang=en#bin) for sequence gaps and CRC failures. |
 
 ## Tools you can run
 
